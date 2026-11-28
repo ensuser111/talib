@@ -164,7 +164,7 @@ ${f("tajweed","المستوى في أحكام التجويد",`<select id="tajwe
 ${f("reason","سبب الرغبة في الانضمام",'<textarea id="reason" name="reason" rows="4" required minlength="10"></textarea>')}
 <button class="btn" id="sb" style="width:100%">إرسال طلب التسجيل</button><div id="st" role="alert"></div></form></div>`},
 
-confirmed:()=>{if(!regOk){location.hash="#/register";return ""}
+confirmed:()=>{
 return `<div class="card" style="text-align:center;padding:40px 20px;margin-top:20px"><div style="font-size:3rem">✅</div><h2>تم استلام طلب تسجيلك بنجاح، نسأل الله لك التوفيق والسداد</h2>
 <p style="margin:12px 0">يمكنك الآن الانضمام إلى قناتنا الرسمية لمتابعة الإعلانات.</p>
 <a class="btn tg" href="${esc(C.telegram)}" target="_blank" rel="noopener">الانضمام إلى قناة الطالب الحافظ على Telegram</a></div>`},
@@ -205,8 +205,11 @@ function bind(){
  document.querySelectorAll(".gal img").forEach(i=>i.onclick=()=>{$("#lb img").src=i.src;$("#lb").style.display="flex"});
 }
 $("#lb").onclick=()=>$("#lb").style.display="none";
+/* الصفحة الرئيسية هي الصفحة الافتراضية: لا يُفتح التسجيل أو التأكيد إلا بضغط الزر */
+const goHome=()=>history.replaceState(null,"",location.pathname+location.search);
 function route(){
- const [p,id]=(location.hash.slice(2)||"home").split("/");
+ let [p,id]=(location.hash.slice(2)||"home").split("/");
+ if(!V[p]||(p==="confirmed"&&!regOk)){if(location.hash)goHome();p="home";id=undefined}
  const v=V[p]||V.home;$("#app").innerHTML=v(id);bind();window.scrollTo(0,0);
  $("#nav").classList.remove("open");
  document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#/"+(p==="program"?"programs":p==="event"?"events":p)));
@@ -217,6 +220,7 @@ $("#mb").onclick=()=>$("#nav").classList.toggle("open");
 $("#fabout").textContent="مشروع قرآني وتربوي لخدمة كتاب الله وتعليمه في برج بوعريريج.";
 $("#flinks").innerHTML=NAV.slice(0,5).map(n=>`<a href="#/${n[0]}">${n[1]}</a>`).join("");
 $("#yr").textContent=new Date().getFullYear();
+{const first=location.hash.slice(2).split("/")[0];if(first==="register"||first==="confirmed")goHome()}
 addEventListener("hashchange",route);route();
 </script>
 </body>
