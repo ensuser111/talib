@@ -1,0 +1,7 @@
+{
+  "name": "talib-alhafid",
+  "private": true,
+  "dependencies": {
+    "@netlify/blobs": "^11.1.7"
+  }
+}
