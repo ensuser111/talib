@@ -1,6 +1,6 @@
 // يستقبل طلب التسجيل، يتحقق منه، يحفظه في Netlify Forms، ثم يُرجع رابط Telegram.
 // الرابط يُقرأ من متغير البيئة TELEGRAM_LINK ولا يظهر في كود الواجهة.
-const REQUIRED = ["fullname","birth","gender","phone","wilaya","baladiya","level","memorized","riwaya","program","tajweed","reason"];
+const REQUIRED = ["fullname","birth","gender","phone","wilaya","baladiya","level","memorized","riwaya","tajweed"];
 
 const json = (status, body) => ({
   statusCode: status,
