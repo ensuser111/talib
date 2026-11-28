@@ -4,43 +4,73 @@
 const crypto = require("crypto");
 const { getStore, connectLambda } = require("@netlify/blobs");
 
-const FIELDS = [
-  ["fullname", "👤 الاسم واللقب"],
-  ["birth", "🎂 تاريخ الميلاد"],
-  ["gender", "⚧ الجنس"],
-  ["phone", "📞 رقم الهاتف"],
-  ["email", "✉️ البريد الإلكتروني"],
-  ["wilaya", "🏙 الولاية"],
-  ["baladiya", "🏘 البلدية"],
-  ["level", "🎓 المستوى الدراسي"],
-  ["memorized", "📖 مقدار المحفوظ"],
-  ["riwaya", "🎙 الرواية"],
-  ["program", "📚 البرنامج المرغوب"],
-  ["tajweed", "📏 المستوى في التجويد"],
-  ["reason", "💬 سبب الرغبة في الانضمام"]
+// أقسام الرسالة وحقولها (تُجلب القيم تلقائياً من نموذج التسجيل)
+const PERSONAL = [
+  ["fullname", "الاسم واللقب"],
+  ["birth", "تاريخ الميلاد"],
+  ["gender", "الجنس"],
+  ["phone", "رقم الهاتف"],
+  ["email", "البريد الإلكتروني"],
+  ["wilaya", "الولاية"],
+  ["baladiya", "البلدية"]
 ];
+const QURANIC = [
+  ["level", "المستوى الدراسي"],
+  ["memorized", "مقدار المحفوظ"],
+  ["riwaya", "الرواية"],
+  ["tajweed", "المستوى في التجويد"]
+];
+const FIELDS = [...PERSONAL, ...QURANIC];
 
 const DUP_WINDOW_MS = 24 * 60 * 60 * 1000; // طلب مطابق تماماً خلال 24 ساعة يُعدّ مكرراً
+const NA = "غير متوفر";
+const SEP = "━━━━━━━━━━━━━━";
+const RLM = "\u200F"; // علامة اتجاه من اليمين لليسار لضبط عرض السطور العربية
 
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+// معالجة الرموز الخاصة بتنسيق Telegram HTML
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const clip = (s, n) => (s.length > n ? s.slice(0, n) + "…" : s);
+const val = (data, k) => {
+  const v = String(data[k] ?? "").trim();
+  return v ? esc(clip(v, 500)) : NA;
+};
+const row = (data, [k, label]) => `${RLM}• <b>${label}:</b> ${val(data, k)}`;
 
 function buildMessage(data, payload) {
-  const lines = FIELDS.map(([k, label]) => {
-    const v = String(data[k] ?? "").trim();
-    return `<b>${label}:</b> ${v ? esc(clip(v, 1500)) : "—"}`;
-  });
-  const when = new Date(payload.created_at || Date.now()).toLocaleString("ar-DZ", {
+  const created = new Date(payload.created_at || Date.now());
+  const when = (isNaN(created) ? new Date() : created).toLocaleString("ar-DZ", {
     timeZone: "Africa/Algiers", dateStyle: "long", timeStyle: "short"
   });
+  const number = payload.number ?? payload.id;
   return [
-    "🕌 <b>طلب تسجيل جديد – الطالب الحافظ</b>",
+    `${RLM}🕌 <b>طلب تسجيل جديد</b>`,
+    `${RLM}<b>مشروع الطالب الحافظ – برج بوعريريج</b>`,
     "",
-    ...lines,
+    SEP,
     "",
-    `🕒 <b>تاريخ الإرسال:</b> ${esc(when)}`,
-    payload.number ? `#️⃣ <b>رقم الطلب:</b> ${esc(payload.number)}` : ""
-  ].filter((l, i, a) => l !== "" || a[i - 1] !== "").join("\n").trim();
+    `${RLM}👤 <b>أولًا: المعلومات الشخصية</b>`,
+    "",
+    ...PERSONAL.map((f) => row(data, f)),
+    "",
+    SEP,
+    "",
+    `${RLM}📖 <b>ثانيًا: المعلومات القرآنية والتعليمية</b>`,
+    "",
+    ...QURANIC.map((f) => row(data, f)),
+    "",
+    SEP,
+    "",
+    `${RLM}📋 <b>معلومات التسجيل</b>`,
+    "",
+    `${RLM}🟡 <b>حالة الطلب:</b> قيد المراجعة`,
+    `${RLM}🕒 <b>تاريخ الإرسال:</b> ${esc(when)}`,
+    `${RLM}🔢 <b>رقم الطلب:</b> ${number != null && String(number).trim() ? esc(number) : NA}`,
+    "",
+    SEP,
+    "",
+    `${RLM}🌿 <b>مشروع الطالب الحافظ</b>`,
+    `${RLM}<i>خدمة كتاب الله وتعليم القرآن الكريم.</i>`
+  ].join("\n");
 }
 
 async function sendTelegram(text) {
@@ -78,6 +108,8 @@ async function claim(store, keys) {
   }
   return { ok: true, taken };
 }
+
+exports.buildMessage = buildMessage;
 
 exports.handler = async (event) => {
   let payload;
