@@ -6,117 +6,123 @@
 <title>الطالب الحافظ | برج بوعريريج</title>
 <meta name="description" content="مشروع قرآني وتربوي لخدمة القرآن الكريم وتعليم التجويد وتشجيع الطلبة على الحفظ والإتقان – برج بوعريريج، الجزائر.">
 <meta property="og:title" content="الطالب الحافظ | برج بوعريريج">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="theme-color" content="#1F4430">
+<script>try{var t=localStorage.getItem("theme")||"light",l=localStorage.getItem("lang")||"ar";document.documentElement.dataset.theme=t;document.documentElement.lang=l;document.documentElement.dir=l==="en"?"ltr":"rtl"}catch(e){}</script>
 <link rel="icon" type="image/png" href="/images/logo-square.png">
 <link rel="apple-touch-icon" href="/images/logo-square.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--g:#0f3d2e;--g2:#1b5a44;--l:#e4efe6;--iv:#faf6ec;--au:#b8975a;--tx:#1d2b25;--mu:#6a766f}
+:root{--g:#1F4430;--g2:#2D5A3D;--l:#E6EDE2;--iv:#F7F8F2;--au:#8A6A16;--gold:#D1B054;--tx:#1E2B22;--mu:#4F5F53;--line:#D9E2D4;--card:#fff;--hd:#1F4430;--nv:#2D5A3D;--ib:#B8C6B3;--eb:#fde8e6;--et:#8a2a20}
+[data-theme=dark]{color-scheme:dark;--iv:#0F1A13;--card:#16241B;--l:#1E3226;--tx:#E6EDE2;--mu:#A9B8AD;--line:#2A4033;--hd:#D5E8D8;--nv:#B7D3BE;--ib:#3D5646;--eb:#3b1d1a;--et:#f4b8b0}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font-family:Tajawal,sans-serif;background:var(--iv);color:var(--tx);line-height:1.9;
-background-image:radial-gradient(circle at 1px 1px,rgba(184,151,90,.12) 1px,transparent 0);background-size:26px 26px}
-h1,h2,h3{font-family:Amiri,serif;color:var(--g);line-height:1.5}
+body{font-family:"IBM Plex Sans Arabic",Tajawal,sans-serif;background:var(--iv);color:var(--tx);line-height:1.9;min-height:100vh;display:flex;flex-direction:column}
+h1,h2,h3{font-family:"Reem Kufi",serif;color:var(--hd);line-height:1.5}
 a{color:inherit;text-decoration:none}
-header{position:sticky;top:0;z-index:50;background:rgba(250,246,236,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e6dcc3}
-.bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:8px 16px}
-.brand{display:flex;align-items:center;gap:10px;font-family:Amiri,serif;font-size:1.3rem;font-weight:700;color:var(--g)}
-.brand img{height:54px;width:auto;display:block;background:#fff;border-radius:12px;border:1px solid #e6dcc3;padding:2px}
-@media(max-width:480px){.brand img{height:46px}.brand{font-size:1.15rem}}
+:focus-visible{outline:3px solid var(--au);outline-offset:2px}
+header{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--line)}
+.bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:4px 16px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Reem Kufi",serif;font-size:1.3rem;font-weight:700;color:var(--hd)}
+.brand img{height:62px;width:auto;display:block}
 nav{display:flex;gap:4px;flex-wrap:wrap}
-nav a{padding:6px 12px;border-radius:99px;font-size:.95rem}
-nav a.on,nav a:hover{background:var(--g);color:#fff}
-#mb{display:none;border:1px solid #e0d4b4;background:none;border-radius:99px;width:44px;height:44px;font-size:1.3rem;cursor:pointer}
-@media(max-width:860px){#mb{display:block}nav{display:none;position:absolute;top:100%;inset-inline:0;background:var(--iv);flex-direction:column;padding:12px;border-bottom:1px solid #e6dcc3}nav.open{display:flex}nav a{padding:12px}}
-main{max-width:1100px;margin:auto;padding:16px}
-.hero{background:linear-gradient(135deg,var(--g),var(--g2));color:#fff;border-radius:28px;padding:48px 24px;position:relative;overflow:hidden;margin-top:8px}
-.hero:after{content:"";position:absolute;inset:0;opacity:.08;background:repeating-conic-gradient(from 0deg at 50% 50%,#fff 0 10deg,transparent 10deg 20deg)}
-.hero>*{position:relative;z-index:1}
-.hero h1{color:#fff;font-size:clamp(2rem,6vw,3.4rem)}
-.hero .q{color:#e3c88f;font-family:Amiri,serif;font-size:1.4rem;margin:8px 0}
-.hero p{max-width:620px;opacity:.92}
-.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;padding:12px 26px;border-radius:99px;background:var(--au);color:#fff;margin:14px 6px 0 0;transition:.25s}
+nav a{padding:6px 12px;border-radius:99px;font-size:.95rem;font-weight:500;color:var(--nv);transition:background .2s,color .2s}
+nav a.on,nav a:hover{background:var(--g2);color:#fff}
+#mb{display:none;font-size:1.3rem;padding:0}
+@media(max-width:1024px){#mb{display:inline-flex}nav{display:none;position:absolute;top:100%;inset-inline:0;background:var(--card);flex-direction:column;padding:12px;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{padding:12px}}
+main{width:100%;max-width:1100px;margin:0 auto;padding:16px;flex:1}
+.hero{background:var(--g);color:#fff;border-radius:28px;padding:40px 32px;margin-top:8px;display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:center}
+.hero .logo{background:#fff;border-radius:24px;padding:20px;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px rgba(0,0,0,.22)}
+.hero .logo img{width:100%;max-width:300px;height:auto;display:block}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding:28px 20px;gap:24px}.hero .logo{order:-1}}
+.hero h1{color:#fff;font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.35;margin-top:6px}
+.hero .q{color:var(--gold);font-family:"Amiri Quran",serif;font-size:1.45rem;margin:10px 0}
+.hero p{max-width:620px;color:#E3ECE0}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;padding:12px 26px;border-radius:99px;background:var(--au);color:#fff;margin:14px 0 0;margin-inline-end:6px;transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.2)}
-.btn.w{background:#fff;color:var(--g)}.btn.o{background:transparent;border:1px solid #fff}
+.btn.w{background:#fff;color:var(--g)}.btn.o{background:transparent;border:1.5px solid #fff}
 .btn:disabled{opacity:.6;cursor:wait}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
-.card{background:#fff;border-radius:22px;padding:20px;box-shadow:0 6px 20px rgba(15,61,46,.08);border:1px solid #efe6cf;transition:.25s}
-a.card:hover{transform:translateY(-4px)}
+.card{background:var(--card);border-radius:20px;padding:20px;box-shadow:0 4px 16px rgba(31,68,48,.06);border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+a.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(31,68,48,.12)}
 .card h3{font-size:1.25rem}.card p{color:var(--mu);font-size:.95rem}
-.stat{text-align:center}.stat b{display:block;font-size:2rem;color:var(--au);font-family:Amiri}
-.sec{margin:34px 0 14px}.sec h2{font-size:1.9rem;border-bottom:3px solid var(--au);display:inline-block;padding-bottom:2px}
-.tag{display:inline-block;background:var(--l);color:var(--g);border-radius:99px;padding:2px 12px;font-size:.8rem}
-.empty{background:var(--l);border-radius:18px;padding:22px;text-align:center;color:var(--g)}
+.sec{margin:38px 0 14px}.sec h2{font-size:1.9rem;border-bottom:3px solid var(--gold);display:inline-block;padding-bottom:2px}
+.tag{display:inline-block;background:var(--l);color:var(--hd);border-radius:99px;padding:2px 12px;font-size:.8rem;font-weight:500}
+.hero .tag{background:rgba(255,255,255,.14);color:#fff}
+.empty{background:var(--l);border-radius:18px;padding:22px;text-align:center;color:var(--hd)}
 form .f{margin-bottom:14px}
 label{display:block;font-weight:700;margin-bottom:4px}
-input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid #e0d4b4;border-radius:16px;background:#f6f0e0}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--au)}
-.msg{padding:12px 16px;border-radius:14px;margin-top:12px}.err{background:#fde8e6;color:#8a2a20}.ok{background:var(--l);color:var(--g)}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--ib);border-radius:14px;background:var(--card);color:var(--tx)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--au);outline-offset:1px}
+.msg{padding:12px 16px;border-radius:14px;margin-top:12px}.err{background:var(--eb);color:var(--et)}.ok{background:var(--l);color:var(--hd)}
 .search{margin-bottom:14px;display:flex;gap:8px;flex-wrap:wrap}.search input,.search select{flex:1;min-width:150px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
 .gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;cursor:pointer}
-.evg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;align-items:start}
-.evg figure{margin:0;background:#fff;border:1px solid #efe6cf;border-radius:20px;padding:10px;box-shadow:0 6px 20px rgba(15,61,46,.08);transition:.25s}
-.evg figure:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(15,61,46,.14)}
-.evi{display:block;width:100%;padding:0;border:0;background:var(--l);border-radius:14px;overflow:hidden;cursor:zoom-in}
-.evi:focus-visible{outline:3px solid var(--au);outline-offset:2px}
-.evi img{display:block;width:100%;height:auto}
-.evg figcaption{font-size:.92rem;font-weight:700;color:var(--g);text-align:center;padding:8px 4px 2px;line-height:1.6}
-@media(max-width:520px){.evg{grid-template-columns:repeat(2,1fr);gap:10px}.evg figure{padding:6px;border-radius:14px}.evg figcaption{font-size:.8rem}}
-#lb{display:none;position:fixed;inset:0;background:rgba(10,30,22,.92);z-index:99;flex-direction:column;align-items:center;justify-content:center;padding:56px 12px 16px}
+#lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px}
 #lb.open{display:flex}
-#lb img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.5);background:#fff}
-#lb p{color:#e3c88f;font-family:Amiri,serif;font-size:1.2rem;margin-top:10px;text-align:center}
-#lb button{position:absolute;border:1px solid rgba(227,200,143,.6);background:rgba(15,61,46,.85);color:#fff;width:46px;height:46px;border-radius:50%;font-size:1.4rem;cursor:pointer;line-height:1}
+#lb img{max-width:100%;max-height:calc(100vh - 130px);object-fit:contain;border-radius:12px}
+#lb p{color:#E6EDE2;font-size:.95rem;margin:0;text-align:center}
+#lb button{position:absolute;width:48px;height:48px;border-radius:99px;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.5);color:#fff;font-size:1.7rem;line-height:1;cursor:pointer}
 #lb button:hover{background:var(--au)}
-#lb .x{top:10px;left:10px}#lb .nx{left:10px;top:50%}#lb .pv{right:10px;top:50%}
-#lb.single .nx,#lb.single .pv{display:none}
+#lb .x{top:12px;left:12px}
+#lb .pv{right:10px;top:50%;transform:translateY(-50%)}
+#lb .nx{left:10px;top:50%;transform:translateY(-50%)}
+#lb.single .pv,#lb.single .nx{display:none}
+.evg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+@media(min-width:700px){.evg{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
+.evg figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.evi{display:block;width:100%;padding:0;border:0;background:none;border-radius:10px;cursor:zoom-in}
+.evi img{display:block;width:100%;height:auto;border-radius:10px}
+.evg figcaption{font-size:.9rem;color:var(--mu);text-align:center}
 .tg{background:#229ed9;font-size:1.1rem;padding:16px 30px}
 ul.l{padding-inline-start:22px}
-footer{background:var(--g);color:#eadfc3;margin-top:50px;padding:34px 16px;text-align:center}
-footer a{margin:0 8px;color:#e3c88f}
-footer .e{font-family:Amiri,serif;font-size:1.3rem;color:#fff;margin:12px 0}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.tools{display:flex;align-items:center;gap:8px}
+.ib{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:44px;min-width:44px;padding:0 10px;border:1px solid var(--line);border-radius:99px;background:none;color:var(--hd);font:inherit;font-weight:600;font-size:.85rem;cursor:pointer;transition:background .2s}
+.ib:hover{background:var(--l)}
+.ic-sun{display:none}
+[data-theme=dark] .ic-sun{display:block}[data-theme=dark] .ic-moon{display:none}
+[data-theme=dark] .brand img{background:#fff;border-radius:12px;padding:2px}
+footer{margin-top:40px;border-top:1px solid var(--line);background:var(--card);padding:20px 16px;text-align:center;color:var(--mu);font-size:.9rem}
+[dir=ltr] #lb .x{left:auto;right:12px}
+[dir=ltr] #lb .pv{right:auto;left:10px}
+[dir=ltr] #lb .nx{left:auto;right:10px}
+[lang=en] h1,[lang=en] h2,[lang=en] h3,[lang=en] .brand{font-family:Poppins,"Reem Kufi",sans-serif}
+[lang=en] body{line-height:1.7}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <!-- نماذج Netlify الثابتة (ضرورية ليتعرف عليها Netlify عند النشر) -->
-<form name="register" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
-<input type="hidden" name="form-name" value="register"><input name="bot-field"><input name="fullname"><input name="birth"><input name="gender"><input name="phone"><input name="email"><input name="wilaya"><input name="baladiya"><input name="level"><input name="memorized"><input name="riwaya"><input name="tajweed"></form>
-<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
-<input type="hidden" name="form-name" value="contact"><input name="bot-field"><input name="name"><input name="email"><textarea name="message"></textarea></form>
+<form name="register" data-netlify="true" netlify-honeypot="bot-field" hidden>
+<input name="bot-field"><input name="fullname"><input name="birth"><input name="gender"><input name="phone"><input name="email"><input name="wilaya"><input name="baladiya"><input name="level"><input name="memorized"><input name="riwaya"><input name="tajweed"></form>
+<form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+<input name="bot-field"><input name="name"><input name="email"><textarea name="message"></textarea></form>
 
 <header><div class="bar">
-<a class="brand" href="#/home"><img src="/images/logo.png" width="208" height="180" alt="شعار الطالب الحافظ – برج بوعريريج"><span>الطالب الحافظ</span></a>
-<button id="mb" aria-label="القائمة">☰</button>
-<nav id="nav"></nav></div></header>
+<a class="brand" href="#/home" aria-label="الطالب الحافظ – برج بوعريريج، الرئيسية"><img src="images/logo.png" alt="شعار الطالب الحافظ" width="72" height="62"></a>
+<nav id="nav" data-nt></nav>
+<div class="tools">
+<button type="button" class="ib" id="tb" data-nt><svg class="ic-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="ic-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+<button type="button" class="ib" id="lgb" data-nt><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><span id="lgt">EN</span></button>
+<button id="mb" class="ib" aria-label="القائمة">☰</button>
+</div></div></header>
 <main id="app"></main>
-<div id="lb" role="dialog" aria-modal="true" aria-label="عرض الصورة"><button class="x" type="button" aria-label="إغلاق">✕</button><button class="pv" type="button" aria-label="الصورة السابقة">›</button><button class="nx" type="button" aria-label="الصورة التالية">‹</button><img alt=""><p></p></div>
-<footer>
-<div class="brand" style="justify-content:center;color:#fff">الطالب الحافظ – برج بوعريريج</div>
-<p id="fabout"></p><p id="flinks" style="margin-top:10px"></p>
-<div class="e">«حامل القرآن حامل راية الإسلام»</div>
-<small>© <span id="yr"></span> الطالب الحافظ. جميع الحقوق محفوظة.</small>
-</footer>
+<footer data-nt><span id="cp"></span></footer>
+<div id="lb" role="dialog" aria-modal="true" aria-label="عرض الصورة"><button type="button" class="x" aria-label="إغلاق">×</button><button type="button" class="pv" aria-label="الصورة السابقة">›</button><img alt=""><p></p><button type="button" class="nx" aria-label="الصورة التالية">‹</button></div>
 
 <script>
 /* ====== إعدادات قابلة للتعديل ====== */
 const C={
- name:"الطالب الحافظ",city:"برج بوعريريج، الجزائر",
- slogan:"حامل القرآن حامل راية الإسلام",
+ name:"الطالب الحافظ",city:"برج بوعريريج، الجزائر",cityEn:"Bordj Bou Arreridj, Algeria",
+ slogan:"حامل القرآن حامل راية الإسلام",sloganEn:"The bearer of the Quran carries the banner of Islam",
  telegram:"https://t.me/atalib_alhafid_2027",
- stats:{"عدد الطلبة":"—","عدد الحفاظ":"—","عدد الحلقات":"—","الأنشطة والفعاليات":"—"}, // عدّلها بالأرقام الحقيقية
  contact:{email:"",phone:"",facebook:"",instagram:"",youtube:""}, // اتركها فارغة لإخفائها
  events:[{t:"فعالية تجريبية",d:"2027-06-01",place:"يُحدَّد لاحقاً",desc:"مثال لشكل صفحة الفعالية.",img:"",demo:1}],
- pastGallery:[ // خزانة الفعاليات السابقة: {src, cap, w, h}
-  {src:"/images/events/event-1.jpg",cap:"بقوة فخذها – المخيم الإلكتروني للحفظ المكثف",w:1079,h:1340},
-  {src:"/images/events/event-2.jpg",cap:"مخيم التبيان… حياة في رحاب القرآن",w:1076,h:1334},
-  {src:"/images/events/event-3.jpg",cap:"المخيمات الصيفية للحفظ المكثف 2026",w:1080,h:1337},
-  {src:"/images/events/event-4.jpg",cap:"المخيم الإلكتروني",w:1080,h:1333},
-  {src:"/images/events/event-5.jpg",cap:"مخيم العلياء للحفظ المكثف",w:1080,h:1338},
-  {src:"/images/events/event-6.jpg",cap:"سلسلة تدبر: ما وراء الآيات",w:1080,h:1343},
-  {src:"/images/events/event-7.jpg",cap:"قريبًا… سلسلة ما وراء الآيات",w:1079,h:1381},
-  {src:"/images/events/event-8.jpg",cap:"وليالٍ عشر",w:1080,h:1075}
+ pastGallery:[ // خزانة الفعاليات السابقة: عدّل العنوان القصير تحت كل صورة
+  {src:"/images/events/event-1.jpg",cap:"من فعاليات المشروع"},{src:"/images/events/event-2.jpg",cap:"من فعاليات المشروع"},
+  {src:"/images/events/event-3.jpg",cap:"من فعاليات المشروع"},{src:"/images/events/event-4.jpg",cap:"من فعاليات المشروع"},
+  {src:"/images/events/event-5.jpg",cap:"من فعاليات المشروع"},{src:"/images/events/event-6.jpg",cap:"من فعاليات المشروع"},
+  {src:"/images/events/event-7.jpg",cap:"من فعاليات المشروع"},{src:"/images/events/event-8.jpg",cap:"من فعاليات المشروع"}
  ],
  achievements:[], // {student, type, date, img}  (بعد موافقة الأولياء/المسؤولين)
  library:[],      // {title, cat, url}  cat: مصاحف | تجويد | متون | شروحات | PDF | صوتيات
@@ -131,19 +137,19 @@ const P=[
 ["تحسين الأداء الصوتي","تدريب على جودة الأداء وضبط الصوت والنَّفَس.","أداء حسن مؤثر ومنضبط."],
 ["تعليم القراءات القرآنية","تعليم القراءات للمستوى المؤهل.","التعرّف على الروايات والإلمام بها."],
 ["التربية على أخلاق القرآن وآدابه","غرس القيم والآداب القرآنية في السلوك.","جيل يجمع بين الحفظ والخلق."]];
-const NAV=[["home","الرئيسية"],["about","عن المشروع"],["programs","البرامج التعليمية"],["halaqat","حلقات القرآن"],["events","الأنشطة والفعاليات"],["achievements","إنجازات الطلبة"],["library","المكتبة القرآنية"],["gallery","معرض الصور"],["register","التسجيل"],["contact","اتصل بنا"]];
+const NAV=[["home","الرئيسية","Home"],["about","عن المشروع","About"],["programs","البرامج التعليمية","Programs"],["halaqat","حلقات القرآن","Quran Circles"],["events","الأنشطة والفعاليات","Events"],["achievements","إنجازات الطلبة","Achievements"],["library","المكتبة القرآنية","Library"],["gallery","معرض الصور","Gallery"],["register","التسجيل","Register"],["contact","اتصل بنا","Contact"]];
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
-let regOk=false;
+let regOk=false;let lang=document.documentElement.lang==="en"?"en":"ar",theme=document.documentElement.dataset.theme==="dark"?"dark":"light";
 const empty=t=>`<div class="empty">${t}</div>`;
 const sec=t=>`<div class="sec"><h2>${t}</h2></div>`;
-const fmt=d=>{try{return new Date(d).toLocaleDateString("ar-DZ",{year:"numeric",month:"long",day:"numeric"})}catch(e){return d}};
+const fmt=d=>{try{return new Date(d).toLocaleDateString(lang==="en"?"en-GB":"ar-DZ",{year:"numeric",month:"long",day:"numeric"})}catch(e){return d}};
 const today=()=>new Date().toISOString().slice(0,10);
 
 const V={
-home:()=>`<section class="hero"><span class="tag">مشروع قرآني تربوي</span><h1>الطالب الحافظ – برج بوعريريج</h1><div class="q">«${C.slogan}»</div>
+home:()=>`<section class="hero"><div><span class="tag">مشروع قرآني تربوي</span><h1>الطالب الحافظ – برج بوعريريج</h1><div class="q">«${C.slogan}»</div>
 <p>مشروع يُعنى بخدمة القرآن الكريم، وتشجيع الطلبة على حفظه وإتقانه، وتعليم أحكام التجويد، وتنمية المهارات العلمية والتربوية المرتبطة به.</p>
-<a class="btn w" href="#/about">اكتشف المشروع</a><a class="btn o" href="#/register">التسجيل والانضمام</a></section>
-${sec("في أرقام")}<div class="grid">${Object.entries(C.stats).map(([k,v])=>`<div class="card stat"><b>${esc(v)}</b>${k}</div>`).join("")}</div>
+<a class="btn w" href="#/about">اكتشف المشروع</a><a class="btn o" href="#/register">التسجيل والانضمام</a></div>
+<div class="logo"><img src="images/logo.png" alt="شعار الطالب الحافظ – برج بوعريريج: طالب يحمل المصحف أمام راية بيضاء فوق كتاب مفتوح" width="799" height="698"></div></section>
 ${sec("برامجنا")}<div class="grid">${P.slice(0,4).map((p,i)=>`<a class="card" href="#/program/${i}"><h3>${p[0]}</h3><p>${p[1]}</p></a>`).join("")}</div>
 <p style="margin-top:12px"><a class="btn" href="#/programs">كل البرامج</a></p>`,
 
@@ -158,10 +164,10 @@ program:i=>{const p=P[i];if(!p)return V.programs();return `${sec(p[0])}<div clas
 
 halaqat:()=>`${sec("حلقات القرآن الكريم")}<div class="card"><ul class="l"><li><b>نظام التسميع:</b> تسميع فردي منتظم مع تصحيح الأداء.</li><li><b>الحفظ والمراجعة:</b> خطة حفظ جديد ومراجعة متدرجة.</li><li><b>المتابعة:</b> متابعة مستوى كل طالب.</li><li><b>آداب الحلقة:</b> الطهارة، الإنصات، حسن الخلق، الالتزام بالمواعيد.</li></ul></div>`,
 
-events:()=>{const t=today(),up=C.events.filter(e=>e.d>=t),pa=C.events.filter(e=>e.d<t);
-const L=a=>a.length?`<div class="grid">${a.map(e=>`<a class="card" href="#/event/${C.events.indexOf(e)}"><span class="tag">${fmt(e.d)}</span><h3>${esc(e.t)}</h3><p>${esc(e.place)}</p></a>`).join("")}</div>`:empty("لا توجد فعاليات.");
-const G=C.pastGallery.length?`<div class="evg">${C.pastGallery.map((g,i)=>`<figure><button type="button" class="evi" data-i="${i}" aria-label="عرض بحجم أكبر: ${esc(g.cap)}"><img src="/.netlify/images?url=${encodeURIComponent(g.src)}&w=640&q=85" data-full="${esc(g.src)}" width="${g.w}" height="${g.h}" alt="${esc(g.cap)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=this.dataset.full"></button><figcaption>${esc(g.cap)}</figcaption></figure>`).join("")}</div>`:"";
-return `${sec("الفعاليات القادمة")}${L(up)}${sec("خزانة الفعاليات السابقة")}${G}${pa.length||!G?L(pa):""}<p style="margin-top:14px;color:var(--mu)">أنواع الأنشطة: الدروس العلمية، دورات التجويد، المسابقات القرآنية، حفلات التكريم، تسليم الإجازات، اللقاءات التربوية.</p>`},
+events:()=>{const t=today(),pa=C.events.filter(e=>e.d<t);
+const L=pa.length?`<div class="grid" style="margin-bottom:16px">${pa.map(e=>`<a class="card" href="#/event/${C.events.indexOf(e)}"><span class="tag">${fmt(e.d)}</span><h3>${esc(e.t)}</h3><p>${esc(e.place)}</p></a>`).join("")}</div>`:"";
+const G=C.pastGallery.length?`<div class="evg">${C.pastGallery.map((g,i)=>`<figure><button type="button" class="evi" aria-label="عرض الصورة ${i+1} بحجم أكبر"><img src="${esc(g.src)}" alt="${esc(g.cap||"")}" loading="lazy"></button><figcaption>${esc(g.cap||"")}</figcaption></figure>`).join("")}</div>`:empty("ستُضاف صور الفعاليات السابقة هنا.");
+return `${sec("الفعاليات السابقة")}${L}${G}<p style="margin-top:14px;color:var(--mu)">أنواع الأنشطة: الدروس العلمية، دورات التجويد، المسابقات القرآنية، حفلات التكريم، تسليم الإجازات، اللقاءات التربوية.</p>`},
 event:i=>{const e=C.events[i];if(!e)return V.events();return `${sec(e.t)}<div class="card">${e.demo?'<span class="tag">مثال تجريبي</span>':""}${e.img?`<img src="${esc(e.img)}" alt="" style="width:100%;border-radius:16px;margin:8px 0">`:""}<p><b>التاريخ:</b> ${fmt(e.d)}</p><p><b>المكان:</b> ${esc(e.place)}</p><p>${esc(e.desc)}</p></div>`},
 
 achievements:()=>`${sec("إنجازات الطلبة")}${C.achievements.length?`<div class="grid">${C.achievements.map(a=>`<div class="card">${a.img?`<img src="${esc(a.img)}" alt="" style="width:100%;border-radius:14px">`:""}<h3>${esc(a.student)}</h3><span class="tag">${esc(a.type)}</span><p>${fmt(a.date)}</p></div>`).join("")}</div>`:empty("تُعرض هنا ختمات القرآن والإجازات والشهادات والمتميزون، بعد الحصول على إذن نشر الأسماء والصور.")}`,
@@ -169,23 +175,23 @@ achievements:()=>`${sec("إنجازات الطلبة")}${C.achievements.length?`
 library:()=>`${sec("المكتبة القرآنية")}<div class="search"><input id="lq" placeholder="ابحث في المكتبة…"><select id="lc"><option value="">كل التصنيفات</option>${["مصاحف","تجويد","متون","شروحات","PDF","صوتيات"].map(c=>`<option>${c}</option>`).join("")}</select></div><div id="ll" class="grid"></div>`,
 gallery:()=>`${sec("معرض الصور")}${C.gallery.length?`<div class="gal">${C.gallery.map(g=>`<img src="${esc(g.src)}" alt="${esc(g.cap||"")}" loading="lazy">`).join("")}</div>`:empty("أضف الصور إلى مجلد images وسجّلها في <code>C.gallery</code>.")}`,
 
-register:()=>{const o=a=>a.map(x=>`<option>${x}</option>`).join("");
+register:()=>{const o=(a,e)=>a.map((x,i)=>`<option${e?` data-en="${e[i]}"`:""}>${x}</option>`).join("");
 const f=(n,l,h,r=1)=>`<div class="f"><label for="${n}">${l}${r?" *":" (اختياري)"}</label>${h}</div>`;
 return `${sec("التسجيل")}<div class="card"><form id="rf" novalidate><input name="bot-field" tabindex="-1" autocomplete="off" style="display:none">
 ${f("fullname","الاسم واللقب",'<input id="fullname" name="fullname" required minlength="3">')}
 ${f("birth","تاريخ الميلاد",'<input id="birth" name="birth" type="date" required>')}
-${f("gender","الجنس",`<select id="gender" name="gender" required><option value="">اختر</option>${o(["ذكر","أنثى"])}</select>`)}
+${f("gender","الجنس",`<select id="gender" name="gender" required><option value="">اختر</option>${o(["ذكر","أنثى"],["Male","Female"])}</select>`)}
 ${f("phone","رقم الهاتف",'<input id="phone" name="phone" type="tel" inputmode="numeric" placeholder="05 / 06 / 07 XX XX XX XX" pattern="0[567][0-9]{8}" required>')}
 ${f("email","البريد الإلكتروني",'<input id="email" name="email" type="email">',0)}
 ${f("wilaya","الولاية",'<input id="wilaya" name="wilaya" required>')}
 ${f("baladiya","البلدية",'<input id="baladiya" name="baladiya" required>')}
-${f("level","المستوى الدراسي",`<select id="level" name="level" required><option value="">اختر</option>${o(["ابتدائي","متوسط","ثانوي","جامعي","غير ذلك"])}</select>`)}
+${f("level","المستوى الدراسي",`<select id="level" name="level" required><option value="">اختر</option>${o(["ابتدائي","متوسط","ثانوي","جامعي","غير ذلك"],["Primary","Middle school","Secondary","University","Other"])}</select>`)}
 ${f("memorized","مقدار المحفوظ من القرآن",'<input id="memorized" name="memorized" required placeholder="مثال: 5 أحزاب / لا شيء">')}
-${f("riwaya","الرواية التي يقرأ بها",`<select id="riwaya" name="riwaya" required><option value="">اختر</option>${o(["ورش عن نافع","حفص عن عاصم","لا أعلم / غير محدد","أخرى"])}</select>`)}
-${f("tajweed","المستوى في أحكام التجويد",`<select id="tajweed" name="tajweed" required><option value="">اختر</option>${o(["مبتدئ","متوسط","متقدم"])}</select>`)}
+${f("riwaya","الرواية التي يقرأ بها",`<select id="riwaya" name="riwaya" required><option value="">اختر</option>${o(["ورش عن نافع","حفص عن عاصم","لا أعلم / غير محدد","أخرى"],["Warsh from Nafi'","Hafs from 'Asim","I don't know / unspecified","Other"])}</select>`)}
+${f("tajweed","المستوى في أحكام التجويد",`<select id="tajweed" name="tajweed" required><option value="">اختر</option>${o(["مبتدئ","متوسط","متقدم"],["Beginner","Intermediate","Advanced"])}</select>`)}
 <button class="btn" id="sb" style="width:100%">إرسال طلب التسجيل</button><div id="st" role="alert"></div></form></div>`},
 
-confirmed:()=>{
+confirmed:()=>{if(!regOk){location.hash="#/register";return ""}
 return `<div class="card" style="text-align:center;padding:40px 20px;margin-top:20px"><div style="font-size:3rem">✅</div><h2>تم استلام طلب تسجيلك بنجاح، نسأل الله لك التوفيق والسداد</h2>
 <p style="margin:12px 0">يمكنك الآن الانضمام إلى قناتنا الرسمية لمتابعة الإعلانات.</p>
 <a class="btn tg" href="${esc(C.telegram)}" target="_blank" rel="noopener">الانضمام إلى قناة الطالب الحافظ على Telegram</a></div>`},
@@ -203,52 +209,120 @@ async function send(form,name,btn,box,okFn){
  const ph=form.elements.phone;if(ph)ph.value=ph.value.replace(/[\s\-.]/g,"").replace(/^\+213/,"0").replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d));
  const bad=[...form.elements].find(el=>el.willValidate&&!el.checkValidity());
  if(bad){const lb=form.querySelector(`label[for="${bad.id}"]`);bad.focus();bad.scrollIntoView({block:"center",behavior:"smooth"});bad.style.outline="2px solid #c0392b";
-  box.className="msg err";box.textContent="تحقق من الحقل: "+(lb?lb.textContent.replace(/\s*\*$/,""):"")+(bad.name==="phone"?" (يجب أن يبدأ بـ 05 أو 06 أو 07 ويتكوّن من 10 أرقام)":"");return}
- if(btn.disabled)return;btn.disabled=true;const old=btn.textContent;btn.textContent="جارٍ الإرسال…";box.className="msg ok";box.textContent="جارٍ إرسال الطلب…";
+  box.className="msg err";box.textContent=tr("تحقق من الحقل: ")+(lb?lb.textContent.replace(/\s*\*$/,""):"")+(bad.name==="phone"?tr(" (يجب أن يبدأ بـ 05 أو 06 أو 07 ويتكوّن من 10 أرقام)"):"");return}
+ if(btn.disabled)return;btn.disabled=true;const old=btn.textContent;btn.textContent=tr("جارٍ الإرسال…");box.className="msg ok";box.textContent=tr("جارٍ إرسال الطلب…");
  try{
   const d=new URLSearchParams(new FormData(form));d.append("form-name",name);
   const r=await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:d.toString()});
   if(!r.ok)throw new Error(r.status);
   okFn();
  }catch(e){box.className="msg err";
-  const hint=location.protocol==="file:"||!/netlify\.app$|\./.test(location.hostname)?" (الصفحة لا تعمل من ملف محلي؛ انشرها على Netlify)":" (رمز الخطأ: "+e.message+"؛ تأكد أن Netlify Forms مفعّل وأن النشر تم بعد رفع هذا الملف)";
-  box.textContent="تعذّر إرسال الطلب ولم يُحفظ."+hint;box.scrollIntoView({block:"center",behavior:"smooth"});btn.disabled=false;btn.textContent=old}
+  const hint=location.protocol==="file:"||!/netlify\.app$|\./.test(location.hostname)?tr(" (الصفحة لا تعمل من ملف محلي؛ انشرها على Netlify)"):tr(" (رمز الخطأ: ")+e.message+tr("؛ تأكد أن Netlify Forms مفعّل وأن النشر تم بعد رفع هذا الملف)");
+  box.textContent=tr("تعذّر إرسال الطلب ولم يُحفظ.")+hint;box.scrollIntoView({block:"center",behavior:"smooth"});btn.disabled=false;btn.textContent=old}
 }
 function bind(){
  const rf=$("#rf");if(rf)rf.onsubmit=e=>{e.preventDefault();send(rf,"register",$("#sb"),$("#st"),()=>{regOk=true;location.hash="#/confirmed"})};
- const cf=$("#cf");if(cf)cf.onsubmit=e=>{e.preventDefault();send(cf,"contact",$("#cb"),$("#cs"),()=>{cf.reset();$("#cs").className="msg ok";$("#cs").textContent="تم إرسال رسالتك بنجاح.";$("#cb").disabled=false;$("#cb").textContent="إرسال"})};
+ const cf=$("#cf");if(cf)cf.onsubmit=e=>{e.preventDefault();send(cf,"contact",$("#cb"),$("#cs"),()=>{cf.reset();$("#cs").className="msg ok";$("#cs").textContent=tr("تم إرسال رسالتك بنجاح.");$("#cb").disabled=false;$("#cb").textContent=tr("إرسال")})};
  const ll=$("#ll");if(ll){const draw=()=>{const q=$("#lq").value.trim(),c=$("#lc").value;const a=C.library.filter(x=>(!c||x.cat===c)&&(!q||x.title.includes(q)));
   ll.innerHTML=a.length?a.map(x=>`<div class="card"><span class="tag">${esc(x.cat)}</span><h3>${esc(x.title)}</h3><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">عرض / تحميل</a></div>`).join(""):empty(C.library.length?"لا توجد نتائج.":"ستُضاف الكتب والملفات هنا عند توفرها (C.library).");};
   $("#lq").oninput=$("#lc").onchange=draw;draw()}
- document.querySelectorAll(".gal img").forEach(i=>i.onclick=()=>openLb([{src:i.src,cap:i.alt}],0));
- document.querySelectorAll(".evi").forEach(b=>b.onclick=()=>openLb(C.pastGallery,+b.dataset.i));
+ document.querySelectorAll(".evi").forEach((b,i)=>b.onclick=()=>openLb(C.pastGallery,i));
+ document.querySelectorAll(".gal img").forEach((im,i)=>im.onclick=()=>openLb(C.gallery,i));
 }
-/* عارض الصور بحجم أكبر */
-let lbList=[],lbI=0;
-function showLb(){const g=lbList[lbI];$("#lb img").src=g.src;$("#lb img").alt=g.cap||"";$("#lb p").textContent=g.cap||""}
-function openLb(list,i){lbList=list;lbI=i;showLb();$("#lb").classList.toggle("single",list.length<2);$("#lb").classList.add("open");document.body.style.overflow="hidden";$("#lb .x").focus()}
-function closeLb(){$("#lb").classList.remove("open");document.body.style.overflow="";$("#lb img").removeAttribute("src")}
-const stepLb=d=>{lbI=(lbI+d+lbList.length)%lbList.length;showLb()};
-$("#lb").onclick=e=>{if(e.target.id==="lb"||e.target.classList.contains("x"))closeLb()};
-$("#lb .nx").onclick=()=>stepLb(1);$("#lb .pv").onclick=()=>stepLb(-1);
-addEventListener("keydown",e=>{if(!$("#lb").classList.contains("open"))return;if(e.key==="Escape")closeLb();else if(e.key==="ArrowLeft")stepLb(1);else if(e.key==="ArrowRight")stepLb(-1)});
-/* الصفحة الرئيسية هي الصفحة الافتراضية: لا يُفتح التسجيل أو التأكيد إلا بضغط الزر */
-const goHome=()=>history.replaceState(null,"",location.pathname+location.search);
-function route(){
- let [p,id]=(location.hash.slice(2)||"home").split("/");
- if(!V[p]||(p==="confirmed"&&!regOk)){if(location.hash)goHome();p="home";id=undefined}
- if($("#lb").classList.contains("open"))closeLb();
- const v=V[p]||V.home;$("#app").innerHTML=v(id);bind();window.scrollTo(0,0);
- $("#nav").classList.remove("open");
- document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#/"+(p==="program"?"programs":p==="event"?"events":p)));
- document.title=(p==="home"?"":"")+"الطالب الحافظ | برج بوعريريج";
+/* عارض الصور: تكبير + تنقل + إغلاق، ويعمل بلوحة المفاتيح */
+let lbL=[],lbI=0,lbBack=null;
+function showLb(){const g=lbL[lbI];$("#lb img").src=g.src;$("#lb img").alt=g.cap||"";$("#lb p").textContent=g.cap||""}
+function openLb(l,i){lbL=l;lbI=i;lbBack=document.activeElement;showLb();const b=$("#lb");b.classList.toggle("single",l.length<2);b.classList.add("open");b.querySelector(".x").focus()}
+function closeLb(){$("#lb").classList.remove("open");if(lbBack&&lbBack.focus)lbBack.focus()}
+const stepLb=d=>{lbI=(lbI+d+lbL.length)%lbL.length;showLb()};
+$("#lb").onclick=e=>{if(e.target.id==="lb")closeLb()};
+$("#lb .x").onclick=closeLb;$("#lb .pv").onclick=()=>stepLb(-1);$("#lb .nx").onclick=()=>stepLb(1);
+addEventListener("keydown",e=>{if(!$("#lb").classList.contains("open"))return;if(e.key==="Escape")closeLb();else if(e.key==="ArrowLeft")stepLb(lang==="en"?-1:1);else if(e.key==="ArrowRight")stepLb(lang==="en"?1:-1)});
+const D={
+"البرامج التعليمية":"Educational Programs","عن الطالب الحافظ":"About Al-Talib Al-Hafiz","حلقات القرآن الكريم":"Holy Quran Circles",
+"الفعاليات السابقة":"Past Events","إنجازات الطلبة":"Student Achievements","المكتبة القرآنية":"Quran Library","معرض الصور":"Photo Gallery","التسجيل":"Registration","اتصل بنا":"Contact Us",
+"مشروع قرآني تربوي":"A Quranic educational project","الطالب الحافظ – برج بوعريريج":"Al-Talib Al-Hafiz – Bordj Bou Arreridj",
+"مشروع يُعنى بخدمة القرآن الكريم، وتشجيع الطلبة على حفظه وإتقانه، وتعليم أحكام التجويد، وتنمية المهارات العلمية والتربوية المرتبطة به.":"A project dedicated to serving the Holy Quran, encouraging students to memorize and master it, teaching the rules of Tajweed, and developing the scholarly and educational skills connected to it.",
+"اكتشف المشروع":"Discover the project","التسجيل والانضمام":"Register & Join","برامجنا":"Our Programs","كل البرامج":"All Programs",
+"شعار الطالب الحافظ – برج بوعريريج: طالب يحمل المصحف أمام راية بيضاء فوق كتاب مفتوح":"Al-Talib Al-Hafiz logo – Bordj Bou Arreridj: a student holding the Quran before a white banner above an open book",
+"شعار الطالب الحافظ":"Al-Talib Al-Hafiz logo","الطالب الحافظ – برج بوعريريج، الرئيسية":"Al-Talib Al-Hafiz – Bordj Bou Arreridj, Home","القائمة":"Menu",
+"عرض الصورة":"Image viewer","إغلاق":"Close","الصورة السابقة":"Previous image","الصورة التالية":"Next image",
+"حفظ القرآن الكريم":"Memorizing the Holy Quran","برنامج لحفظ القرآن الكريم حفظاً متقناً بمنهج متدرج.":"A program for memorizing the Holy Quran with mastery through a gradual curriculum.","حفظ صحيح ومتقن، وربط الحفظ بالفهم والعمل.":"Correct and precise memorization, linking memorization with understanding and practice.",
+"مراجعة المحفوظ وضبطه":"Reviewing and Perfecting What Is Memorized","متابعة منتظمة لتثبيت المحفوظ وضبطه.":"Regular follow-up to consolidate and perfect memorization.","تثبيت الحفظ وتفادي النسيان.":"Consolidating memorization and avoiding forgetting.",
+"أحكام التجويد":"Tajweed Rules","تعلّم أحكام التجويد نظرياً وتطبيقياً.":"Learning the Tajweed rules both theoretically and practically.","إتقان الأحكام وتطبيقها في التلاوة.":"Mastering the rules and applying them in recitation.",
+"دراسة المتون العلمية في التجويد":"Study of Scholarly Texts on Tajweed","شرح المتون وحفظها على الطلبة المؤهلين.":"Explanation and memorization of the texts for qualified students.","التأصيل العلمي لعلم التجويد.":"Scholarly grounding in the science of Tajweed.",
+"تصحيح التلاوة":"Recitation Correction","تصحيح الأخطاء الجلية والخفية بالتسميع الفردي.":"Correcting obvious and subtle errors through individual recitation.","تلاوة سليمة وفق قواعد الأداء.":"Sound recitation according to the rules of performance.",
+"تحسين الأداء الصوتي":"Improving Vocal Performance","تدريب على جودة الأداء وضبط الصوت والنَّفَس.":"Training on quality of delivery and control of voice and breath.","أداء حسن مؤثر ومنضبط.":"A beautiful, moving and disciplined delivery.",
+"تعليم القراءات القرآنية":"Teaching Quranic Recitations (Qira'at)","تعليم القراءات للمستوى المؤهل.":"Teaching the Qira'at to qualified levels.","التعرّف على الروايات والإلمام بها.":"Becoming acquainted with the transmissions (riwayat) and gaining familiarity with them.",
+"التربية على أخلاق القرآن وآدابه":"Education in the Ethics and Manners of the Quran","غرس القيم والآداب القرآنية في السلوك.":"Instilling Quranic values and manners in behavior.","جيل يجمع بين الحفظ والخلق.":"A generation that combines memorization with good character.",
+"الوصف":"Description","الأهداف":"Objectives","الفئة المستهدفة":"Target Audience","يُعلن عنها المسؤولون.":"To be announced by the administrators.","طريقة الدراسة":"Method of Study","تُعلن عند فتح التسجيل.":"Announced when registration opens.","شروط المشاركة":"Participation Requirements","مواعيد الدراسة":"Study Schedule","تُنشر عند توفرها.":"Will be published when available.","سجّل الآن":"Register Now",
+"«الطالب الحافظ» مشروع قرآني وتربوي في ولاية برج بوعريريج، يسعى إلى بناء جيل متقن لكتاب الله، يجمع بين الحفظ الصحيح، والتلاوة المتقنة، والأخلاق الحسنة.":"“Al-Talib Al-Hafiz” is a Quranic and educational project in Bordj Bou Arreridj Province, seeking to build a generation that masters the Book of God, combining correct memorization, precise recitation, and good character.",
+"تشجيع الطلبة على حفظ القرآن الكريم وإتقانه.":"Encouraging students to memorize the Holy Quran and master it.","تعليم أحكام التجويد وتصحيح التلاوة.":"Teaching the Tajweed rules and correcting recitation.","تنمية المهارات العلمية والتربوية المرتبطة بالقرآن.":"Developing the scholarly and educational skills related to the Quran.","غرس أخلاق القرآن وآدابه.":"Instilling the ethics and manners of the Quran.",
+"الرؤية والرسالة والقيم":"Vision, Mission & Values","تُضاف نصوص الرؤية والرسالة والقيم والفئة المستهدفة الرسمية هنا من قِبل المسؤولين (في كائن":"The official vision, mission, values and target audience texts will be added here by the administrators (in the object","أعلى الملف).":"at the top of the file).",
+"نظام التسميع:":"Recitation system:","تسميع فردي منتظم مع تصحيح الأداء.":"Regular individual recitation with correction of delivery.","الحفظ والمراجعة:":"Memorization & review:","خطة حفظ جديد ومراجعة متدرجة.":"A plan for new memorization and gradual review.","المتابعة:":"Follow-up:","متابعة مستوى كل طالب.":"Monitoring each student's level.","آداب الحلقة:":"Circle etiquette:","الطهارة، الإنصات، حسن الخلق، الالتزام بالمواعيد.":"Purity, attentive listening, good manners, punctuality.",
+"مثال تجريبي":"Demo example","فعالية تجريبية":"Demo event","يُحدَّد لاحقاً":"To be determined","مثال لشكل صفحة الفعالية.":"An example of how an event page looks.","التاريخ:":"Date:","المكان:":"Location:","من فعاليات المشروع":"From the project's events","ستُضاف صور الفعاليات السابقة هنا.":"Photos of past events will be added here.",
+"أنواع الأنشطة: الدروس العلمية، دورات التجويد، المسابقات القرآنية، حفلات التكريم، تسليم الإجازات، اللقاءات التربوية.":"Types of activities: scholarly lessons, Tajweed courses, Quran competitions, honoring ceremonies, awarding of ijazahs, educational gatherings.",
+"تُعرض هنا ختمات القرآن والإجازات والشهادات والمتميزون، بعد الحصول على إذن نشر الأسماء والصور.":"Quran completions, ijazahs, certificates and outstanding students will be displayed here, after obtaining permission to publish names and photos.",
+"ابحث في المكتبة…":"Search the library…","كل التصنيفات":"All categories","مصاحف":"Mushafs","تجويد":"Tajweed","متون":"Texts","شروحات":"Commentaries","صوتيات":"Audio","عرض / تحميل":"View / Download","لا توجد نتائج.":"No results.","ستُضاف الكتب والملفات هنا عند توفرها (C.library).":"Books and files will be added here when available (C.library).",
+"أضف الصور إلى مجلد images وسجّلها في":"Add the photos to the images folder and register them in",
+"الاسم واللقب":"Full name","تاريخ الميلاد":"Date of birth","الجنس":"Gender","اختر":"Select","رقم الهاتف":"Phone number","البريد الإلكتروني":"Email","الولاية":"Wilaya (Province)","البلدية":"Municipality","المستوى الدراسي":"Education level","مقدار المحفوظ من القرآن":"Amount of Quran memorized","مثال: 5 أحزاب / لا شيء":"Example: 5 hizbs / none","الرواية التي يقرأ بها":"Riwaya (recitation) used","المستوى في أحكام التجويد":"Tajweed level","إرسال طلب التسجيل":"Submit registration request",
+"تم استلام طلب تسجيلك بنجاح، نسأل الله لك التوفيق والسداد":"Your registration request was received successfully. We ask God to grant you success and guidance.","يمكنك الآن الانضمام إلى قناتنا الرسمية لمتابعة الإعلانات.":"You can now join our official channel to follow announcements.","الانضمام إلى قناة الطالب الحافظ على Telegram":"Join the Al-Talib Al-Hafiz channel on Telegram",
+"معلومات التواصل":"Contact Information","البريد":"Email","الهاتف":"Phone","ستُضاف بيانات التواصل الرسمية هنا.":"Official contact details will be added here.","الاسم":"Name","الرسالة":"Message","إرسال":"Send",
+"تحقق من الحقل:":"Check the field:","(يجب أن يبدأ بـ 05 أو 06 أو 07 ويتكوّن من 10 أرقام)":"(must start with 05, 06 or 07 and have 10 digits)","جارٍ الإرسال…":"Sending…","جارٍ إرسال الطلب…":"Sending your request…","تعذّر إرسال الطلب ولم يُحفظ.":"The request could not be sent and was not saved.",
+"(الصفحة لا تعمل من ملف محلي؛ انشرها على Netlify)":"(the page doesn't work from a local file; deploy it on Netlify)","(رمز الخطأ:":"(Error code:","؛ تأكد أن Netlify Forms مفعّل وأن النشر تم بعد رفع هذا الملف)":"; make sure Netlify Forms is enabled and that you deployed after uploading this file)","تم إرسال رسالتك بنجاح.":"Your message was sent successfully."
+};
+D["«"+C.slogan+"»"]="“"+C.sloganEn+"”";
+D["📍 "+C.city]="📍 "+C.cityEn;
+const OT=new WeakMap(),OA=new WeakMap(),ATTRS=["placeholder","aria-label","alt","title"];
+function tr(s){
+ if(lang!=="en")return s;
+ const m=s.match(/^(\s*)([\s\S]*?)(\s*)$/),k=m[2];if(!k)return s;
+ let v=D[k];
+ if(v===undefined){const r=k.match(/^(.*?)\s+(\*|\(اختياري\))$/);if(r&&D[r[1]]!==undefined)v=D[r[1]]+(r[2]==="*"?" *":" (optional)")}
+ if(v===undefined){const r=k.match(/^عرض الصورة (\d+) بحجم أكبر$/);if(r)v="View image "+r[1]+" enlarged"}
+ return v===undefined?s:m[1]+v+m[3];
 }
-$("#nav").innerHTML=NAV.map(n=>`<a href="#/${n[0]}">${n[1]}</a>`).join("");
+function applyTheme(){
+ const en=lang==="en",dk=theme==="dark";
+ document.documentElement.dataset.theme=theme;
+ const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=dk?"#0F1A13":"#1F4430";
+ const t=$("#tb"),l=en?(dk?"Switch to light mode":"Switch to dark mode"):(dk?"التبديل إلى الوضع المضيء":"التبديل إلى الوضع الداكن");
+ t.setAttribute("aria-label",l);t.title=l;
+ const g=$("#lgb"),gl=en?"التبديل إلى العربية (Switch to Arabic)":"Switch to English (التبديل إلى الإنجليزية)";
+ g.setAttribute("aria-label",gl);g.title=gl;$("#lgt").textContent=en?"عربي":"EN";
+}
+function applyLang(){
+ const en=lang==="en";
+ document.documentElement.lang=lang;document.documentElement.dir=en?"ltr":"rtl";
+ document.querySelectorAll("option:not([value])").forEach(o=>o.setAttribute("value",o.textContent.trim()));
+ const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+ while(n=w.nextNode()){const p=n.parentElement;if(!p||p.closest("[data-nt],script,style"))continue;
+  if(!OT.has(n))OT.set(n,n.nodeValue);
+  const o=OT.get(n),de=p.tagName==="OPTION"&&p.dataset.en;
+  n.nodeValue=en&&de?de:tr(o)}
+ document.querySelectorAll("[placeholder],[aria-label],[alt],[title]").forEach(el=>{
+  if(el.closest("[data-nt]"))return;
+  let o=OA.get(el);if(!o){o={};OA.set(el,o)}
+  ATTRS.forEach(a=>{if(!el.hasAttribute(a))return;if(!(a in o))o[a]=el.getAttribute(a);el.setAttribute(a,tr(o[a]))})});
+ $("#lb .pv").textContent=en?"‹":"›";$("#lb .nx").textContent=en?"›":"‹";
+ document.title=en?"Al-Talib Al-Hafiz | Bordj Bou Arreridj":"الطالب الحافظ | برج بوعريريج";
+ const y=new Date().getFullYear();
+ $("#cp").textContent=en?`© ${y} Al-Talib Al-Hafiz – ${C.cityEn}. All rights reserved.`:`© ${y} ${C.name} – ${C.city}. جميع الحقوق محفوظة.`;
+ applyTheme();
+}
+function renderNav(){
+ const p=(location.hash.slice(2)||"home").split("/")[0],cur=p==="program"?"programs":p==="event"?"events":p;
+ $("#nav").innerHTML=NAV.map(n=>`<a href="#/${n[0]}"${n[0]===cur?' class="on"':""}>${lang==="en"?n[2]:n[1]}</a>`).join("");
+}
+function render(){
+ const [p,id]=(location.hash.slice(2)||"home").split("/");
+ const v=V[p]||V.home;$("#app").innerHTML=v(id);bind();renderNav();applyLang();
+}
+function route(){render();window.scrollTo(0,0);$("#nav").classList.remove("open")}
 $("#mb").onclick=()=>$("#nav").classList.toggle("open");
-$("#fabout").textContent="مشروع قرآني وتربوي لخدمة كتاب الله وتعليمه في برج بوعريريج.";
-$("#flinks").innerHTML=NAV.slice(0,5).map(n=>`<a href="#/${n[0]}">${n[1]}</a>`).join("");
-$("#yr").textContent=new Date().getFullYear();
-{const first=location.hash.slice(2).split("/")[0];if(first==="register"||first==="confirmed")goHome()}
+$("#tb").onclick=()=>{theme=theme==="dark"?"light":"dark";try{localStorage.setItem("theme",theme)}catch(e){}applyTheme()};
+$("#lgb").onclick=()=>{lang=lang==="en"?"ar":"en";try{localStorage.setItem("lang",lang)}catch(e){}
+ if(document.querySelector("#rf,#cf")){renderNav();applyLang()}else render()};
 addEventListener("hashchange",route);route();
 </script>
 </body>
