@@ -24,7 +24,7 @@ a{color:inherit;text-decoration:none}
 header{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--line)}
 .bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:4px 16px}
 .brand{display:flex;align-items:center;gap:10px;font-family:"Reem Kufi",serif;font-size:1.3rem;font-weight:700;color:var(--hd)}
-.brand img{height:62px;width:auto;display:block}
+.brand img{height:62px;width:auto;display:block;background:#fff;filter:none;opacity:1}
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav a{padding:6px 12px;border-radius:99px;font-size:.95rem;font-weight:500;color:var(--nv);transition:background .2s,color .2s}
 nav a.on,nav a:hover{background:var(--g2);color:#fff}
@@ -81,8 +81,12 @@ ul.l{padding-inline-start:22px}
 .ib:hover{background:var(--l)}
 .ic-sun{display:none}
 [data-theme=dark] .ic-sun{display:block}[data-theme=dark] .ic-moon{display:none}
-[data-theme=dark] .brand img{background:#fff;border-radius:12px;padding:2px}
 footer{margin-top:40px;border-top:1px solid var(--line);background:var(--card);padding:20px 16px;text-align:center;color:var(--mu);font-size:.9rem}
+.soc{display:flex;justify-content:center;gap:14px;margin-bottom:12px}
+.soc a{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#fff;border:1.5px solid var(--gold);box-shadow:0 4px 12px rgba(31,68,48,.1);transition:transform .2s,box-shadow .2s,border-color .2s}
+.soc a:hover{transform:translateY(-3px);border-color:var(--g2);box-shadow:0 8px 18px rgba(31,68,48,.18)}
+.soc svg{width:26px;height:26px;display:block}
+@media(max-width:480px){.soc{gap:12px}.soc a{width:42px;height:42px}.soc svg{width:24px;height:24px}}
 [dir=ltr] #lb .x{left:auto;right:12px}
 [dir=ltr] #lb .pv{right:auto;left:10px}
 [dir=ltr] #lb .nx{left:auto;right:10px}
@@ -107,7 +111,7 @@ footer{margin-top:40px;border-top:1px solid var(--line);background:var(--card);p
 <button id="mb" class="ib" aria-label="القائمة">☰</button>
 </div></div></header>
 <main id="app"></main>
-<footer data-nt><span id="cp"></span></footer>
+<footer data-nt><div class="soc"><a href="https://www.instagram.com/altalibalhafidh.dz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igg" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="6" fill="url(#igg)"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.3" cy="7.7" r="1.05" fill="#fff"/></svg></a><a href="https://www.facebook.com/share/1CxS71BTn8/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path fill="#fff" d="M15.12 15.47 15.65 12h-3.33V9.75c0-.95.47-1.88 1.95-1.88h1.51V4.92s-1.37-.23-2.68-.23c-2.74 0-4.53 1.66-4.53 4.66V12H5.53v3.47h3.04V24h3.75v-8.53h2.8z"/></svg></a><a href="https://t.me/altalibalhafidhdz" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#229ED9"/><path fill="#fff" d="M5.43 11.87c3.5-1.52 5.83-2.53 7-3.02 3.33-1.39 4.02-1.63 4.47-1.64.1 0 .32.02.47.14.12.1.15.23.17.33.02.1.04.3.02.47-.18 1.9-.96 6.5-1.36 8.63-.17.9-.5 1.2-.82 1.23-.7.06-1.22-.46-1.9-.9-1.05-.69-1.65-1.12-2.67-1.8-1.18-.77-.42-1.2.26-1.9.18-.18 3.24-2.97 3.3-3.22 0-.03.01-.15-.06-.21s-.17-.04-.25-.02c-.1.02-1.79 1.14-5.06 3.35-.48.33-.91.49-1.3.48-.43-.01-1.25-.24-1.86-.44-.75-.24-1.35-.37-1.3-.79.03-.22.33-.44.89-.67z"/></svg></a></div><span id="cp"></span></footer>
 <div id="lb" role="dialog" aria-modal="true" aria-label="عرض الصورة"><button type="button" class="x" aria-label="إغلاق">×</button><button type="button" class="pv" aria-label="الصورة السابقة">›</button><img alt=""><p></p><button type="button" class="nx" aria-label="الصورة التالية">‹</button></div>
 
 <script>
@@ -149,7 +153,7 @@ const V={
 home:()=>`<section class="hero"><div><span class="tag">مشروع قرآني تربوي</span><h1>الطالب الحافظ – برج بوعريريج</h1><div class="q">«${C.slogan}»</div>
 <p>مشروع يُعنى بخدمة القرآن الكريم، وتشجيع الطلبة على حفظه وإتقانه، وتعليم أحكام التجويد، وتنمية المهارات العلمية والتربوية المرتبطة به.</p>
 <a class="btn w" href="#/about">اكتشف المشروع</a><a class="btn o" href="#/register">التسجيل والانضمام</a></div>
-<div class="logo"><img src="images/logo.png" alt="شعار الطالب الحافظ – برج بوعريريج: طالب يحمل المصحف أمام راية بيضاء فوق كتاب مفتوح" width="799" height="698"></div></section>
+<div class="logo"><img src="images/logo-national.jpg" alt="شعار الطالب الحافظ الوطني: طالب يحمل المصحف أمام راية بيضاء فوق كتاب مفتوح" width="1079" height="1072"></div></section>
 ${sec("برامجنا")}<div class="grid">${P.slice(0,4).map((p,i)=>`<a class="card" href="#/program/${i}"><h3>${p[0]}</h3><p>${p[1]}</p></a>`).join("")}</div>
 <p style="margin-top:12px"><a class="btn" href="#/programs">كل البرامج</a></p>`,
 
@@ -244,7 +248,7 @@ const D={
 "مشروع قرآني تربوي":"A Quranic educational project","الطالب الحافظ – برج بوعريريج":"Al-Talib Al-Hafiz – Bordj Bou Arreridj",
 "مشروع يُعنى بخدمة القرآن الكريم، وتشجيع الطلبة على حفظه وإتقانه، وتعليم أحكام التجويد، وتنمية المهارات العلمية والتربوية المرتبطة به.":"A project dedicated to serving the Holy Quran, encouraging students to memorize and master it, teaching the rules of Tajweed, and developing the scholarly and educational skills connected to it.",
 "اكتشف المشروع":"Discover the project","التسجيل والانضمام":"Register & Join","برامجنا":"Our Programs","كل البرامج":"All Programs",
-"شعار الطالب الحافظ – برج بوعريريج: طالب يحمل المصحف أمام راية بيضاء فوق كتاب مفتوح":"Al-Talib Al-Hafiz logo – Bordj Bou Arreridj: a student holding the Quran before a white banner above an open book",
+"شعار الطالب الحافظ الوطني: طالب يحمل المصحف أمام راية بيضاء فوق كتاب مفتوح":"National Al-Talib Al-Hafiz logo: a student holding the Quran before a white banner above an open book",
 "شعار الطالب الحافظ":"Al-Talib Al-Hafiz logo","الطالب الحافظ – برج بوعريريج، الرئيسية":"Al-Talib Al-Hafiz – Bordj Bou Arreridj, Home","القائمة":"Menu",
 "عرض الصورة":"Image viewer","إغلاق":"Close","الصورة السابقة":"Previous image","الصورة التالية":"Next image",
 "حفظ القرآن الكريم":"Memorizing the Holy Quran","برنامج لحفظ القرآن الكريم حفظاً متقناً بمنهج متدرج.":"A program for memorizing the Holy Quran with mastery through a gradual curriculum.","حفظ صحيح ومتقن، وربط الحفظ بالفهم والعمل.":"Correct and precise memorization, linking memorization with understanding and practice.",
